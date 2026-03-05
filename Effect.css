@@ -1,0 +1,47 @@
+.logo {
+    display: inline-block; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ff60c7; 
+    color: white;
+    text-align: center;
+    justify-content: center;    
+    align-items: center;
+    padding: 10px 40px; 
+    border-radius: 15px;
+    font-weight: bold;
+    margin-top: -21px;
+}
+body {
+    text-align: center;
+    background-color: rgb(70, 68, 69); /* สีพื้นหลังเดิมของคุณ */
+    padding-top: 50px;
+}
+.list { 
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    border-radius: 15px;     
+    gap: 15px;               
+    padding: 20px;
+    background-color: #e5b4b4;  
+    min-height: 20vh;  
+    margin-top: 35px;     
+}
+.box {
+    background-color: #e993e6; 
+    color: white;              
+    padding: 15px 30px;        
+    border-radius: 12px;       
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+    cursor: pointer;           
+}
+footer img {
+    background-color: #e993e6; 
+    padding: -15px -30px;
+    border-radius: 12px; 
+    box-shadow: 0 4px 6px rgb(234, 233, 233); 
+    margin-top: 15px;
+}

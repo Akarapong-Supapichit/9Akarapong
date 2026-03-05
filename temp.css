@@ -1,0 +1,26 @@
+.content h1 { 
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: flex-start;
+    border-radius: 15px;     
+    gap: 2px;               
+    padding: 10px;
+    background-color: #ffdede;  
+    min-height: auto;  
+    margin-top: 12px;
+    margin-bottom: -1px;  
+    margin-left: 10px;
+}
+.content p { 
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: flex-start;
+    border-radius: 15px;                    
+    padding: 10px;
+    background-color: #ffdede;  
+    min-height: auto;
+    margin-top: 4px;  
+    margin-left: 10px;
+}
